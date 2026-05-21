@@ -8,6 +8,7 @@ This wiki covers LTI 1.3 implementation in Open edX, maintained by Claude Code.
 
 - [lti-core-spec-v1.3](lti-core-spec-v1.3.md) — IMS LTI Core Specification v1.3 (Apr 2019, Doc v3): protocol overview, claims, roles, services
 - [xblock-lti-consumer-readme](xblock-lti-consumer-readme.md) — xblock-lti-consumer README: XBlock setup, LTI 1.3 config, LTI Advantage, reusable config
+- [openedx-ltistore-readme](openedx-ltistore-readme.md) — openedx-ltistore README: filter mechanism, admin setup, Filter Key format
 
 ## Core concepts — protocol
 

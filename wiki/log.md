@@ -4,6 +4,19 @@ Append-only record of all wiki operations.
 
 ---
 
+## 2026-05-21 — Ingest: openedx-ltistore README
+
+**Source**: `raw/openedx-ltistore-readme.md`
+
+**Pages created**:
+- `openedx-ltistore-readme.md` — source summary
+
+**Pages updated**:
+- `lti-reusable-config.md` — full rewrite: added openedx-filters mechanism, correct field name ("External ID" not "External Config ID"), Filter Key format (`lti_store:<id>`), migration command, full step-by-step setup, added source
+- `index.md` — added openedx-ltistore-readme entry
+
+---
+
 ## 2026-05-21 — Ingest: xblock-lti-consumer README
 
 **Source**: `raw/xblock-lti-consumer-readme.rst`

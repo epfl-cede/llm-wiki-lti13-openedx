@@ -15,6 +15,15 @@
 - **License**: AGPL v3
 - **Status**: Maintained
 
+## Code reference
+
+When uncertain about XBlock behavior — views, models, URL patterns, cache logic — check source directly:
+
+- **GitHub**: https://github.com/openedx/xblock-lti-consumer
+- **Local**: `~/src/xblock-lti-consumer`
+
+Fetch specific files via WebFetch from raw GitHub URL, or read local source with Read/Bash tools.
+
 ## What this doc covers
 
 1. Installation and Studio enablement
