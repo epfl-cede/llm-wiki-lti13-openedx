@@ -139,6 +139,7 @@ Save.
 | Field | Value |
 |-------|-------|
 | Title | Any descriptive name (e.g., "LMS Consumer") |
+| Issuer | `https://lms.example.com` (Consumer LMS URL) |
 | Client id | Client ID from Step 3 |
 | Auth login url | OIDC Callback URL from Step 3 |
 | Auth token url | Access Token URL from Step 3 |

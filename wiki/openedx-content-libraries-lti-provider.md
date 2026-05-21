@@ -88,6 +88,7 @@ One record per registered consumer (Platform). Registers the consumer's identity
 | Field | Description |
 |-------|-------------|
 | Title | Label for this consumer |
+| Issuer | Consumer LMS URL (e.g. `https://lms.example.com`) — must be exact |
 | Client id | Client ID from consumer block |
 | Auth login url | Consumer's OIDC callback URL |
 | Auth token url | Consumer's OAuth 2.0 token URL |
