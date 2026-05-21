@@ -2,7 +2,7 @@
 
 **Summary**: LTI services are direct platform↔tool REST connections (not browser-mediated), protected by OAuth 2.0 bearer tokens.
 
-**Sources**: `Learning Tools Interoperability Core Specification 1.3 - IMS Global Learning Consortium.md`
+**Sources**: `Learning Tools Interoperability Core Specification 1.3 - IMS Global Learning Consortium.md`, `xblock-lti-consumer-readme.rst`
 
 **Last updated**: 2026-05-21
 
@@ -76,8 +76,22 @@ Major service specs (separate documents):
 - **NRPS** (Names and Role Provisioning Services) — course roster
 - **Deep Linking** — content item selection
 
+See [[lti-advantage-services]] for Open edX configuration of each.
+
+## Open edX — token endpoint URL
+
+In `lti_consumer` XBlock, the OAuth 2.0 token endpoint exposed to tools:
+
+```
+/api/lti_consumer/v1/token/<uuid>/
+```
+
+`<uuid>` is the XBlock's config UUID. Provided to tool in Studio preview. Hosted at `LTI_API_BASE` (must be internet-accessible).
+
 ## Related pages
 
 - [[lti-launch-flow]]
 - [[jwt-claims]]
 - [[deployment-id]]
+- [[lti-advantage-services]]
+- [[lti-consumer-xblock]]

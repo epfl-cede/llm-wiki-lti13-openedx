@@ -87,9 +87,24 @@ The core launch message type is `LtiResourceLinkRequest`. See [[jwt-claims]] for
 - Platform validates `nonce` to prevent replay
 - Tool validates JWT signature against platform JWKS
 
+## Open edX consumer-side URLs
+
+When LMS is the Platform (using `lti_consumer` XBlock):
+
+| Role in flow | URL |
+|-------------|-----|
+| OIDC Callback (redirect_uri, step 2) | `/api/lti_consumer/v1/launch/` |
+| Platform JWKS (tool fetches to verify) | `/api/lti_consumer/v1/public_keysets/<uuid>` |
+| OAuth 2.0 token endpoint | `/api/lti_consumer/v1/token/<uuid>` |
+
+`LTI_API_BASE` setting controls the host for JWKS and token URLs — must be internet-accessible so the tool server can reach them. `LTI_BASE` controls the OIDC callback URL.
+
+See [[lti-consumer-xblock]] for full config details.
+
 ## Related pages
 
 - [[platform-and-tool]]
 - [[jwt-claims]]
 - [[deployment-id]]
 - [[services]]
+- [[lti-consumer-xblock]]

@@ -4,6 +4,23 @@ Append-only record of all wiki operations.
 
 ---
 
+## 2026-05-21 — Ingest: xblock-lti-consumer README
+
+**Source**: `raw/xblock-lti-consumer-readme.rst`
+
+**Pages created**:
+- `xblock-lti-consumer-readme.md` — source summary
+- `lti-consumer-xblock.md` — XBlock architecture, Studio settings, URL patterns, LTI_BASE vs LTI_API_BASE
+- `lti-advantage-services.md` — AGS (declarative vs programmatic), Deep Linking, NRPS
+- `lti-reusable-config.md` — openedx-ltistore plugin, waffle flags
+
+**Pages updated**:
+- `lti-launch-flow.md` — added Open edX consumer-side URL section; added source
+- `services.md` — added Open edX token endpoint URL; added LTI Advantage link; added source
+- `index.md` — added new pages, reorganized into protocol + Open edX sections
+
+---
+
 ## 2026-05-21 — Initial ingest: LTI Core Spec v1.3
 
 **Source**: `raw/Learning Tools Interoperability Core Specification 1.3 - IMS Global Learning Consortium.md`
