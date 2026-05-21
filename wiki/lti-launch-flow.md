@@ -2,7 +2,7 @@
 
 **Summary**: The three-step OIDC-based flow by which a Platform launches a user into a Tool.
 
-**Sources**: `Learning Tools Interoperability Core Specification 1.3 - IMS Global Learning Consortium.md`, `xblock-lti-consumer-readme.rst`
+**Sources**: `Learning Tools Interoperability Core Specification 1.3 - IMS Global Learning Consortium.md`, `xblock-lti-consumer-readme.rst`, `SMS-LTI 1.3 Setup Guide - Open edX library unit as LTI provider.pdf`
 
 **Last updated**: 2026-05-21
 
@@ -86,6 +86,20 @@ The core launch message type is `LtiResourceLinkRequest`. See [[jwt-claims]] for
 - Platform validates `state` to prevent CSRF
 - Platform validates `nonce` to prevent replay
 - Tool validates JWT signature against platform JWKS
+
+## Open edX provider-side URLs
+
+When Studio/CMS is the Tool (Content Libraries as LTI provider):
+
+| Role in flow | URL |
+|-------------|-----|
+| OIDC Login initiation (step 1 target) | `https://studio.example.com/api/libraries/v2/lti/1.3/login/` |
+| Launch endpoint (step 3 target) | `https://studio.example.com/api/libraries/v2/lti/1.3/launch/?id={usage_key}` |
+| Provider JWKS | `https://studio.example.com/api/libraries/v2/lti/1.3/pub/jwks/` |
+
+`?id=` param in launch URL = Usage Key of library component (`lb:ORG:SLUG:TYPE:ID`). Required.
+
+See [[openedx-content-libraries-lti-provider]] for full provider architecture.
 
 ## Open edX consumer-side URLs
 

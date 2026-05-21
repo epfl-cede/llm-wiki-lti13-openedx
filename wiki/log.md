@@ -4,6 +4,24 @@ Append-only record of all wiki operations.
 
 ---
 
+## 2026-05-21 — Ingest: SMS-LTI 1.3 Setup Guide PDF
+
+**Source**: `raw/SMS-LTI 1.3 Setup Guide - Open edX library unit as LTI provider.pdf`
+
+**Tested on**: Teak release
+
+**Pages created**:
+- `sms-lti-setup-guide.md` — source summary
+- `openedx-self-referential-setup.md` — complete step-by-step operational guide (same-instance setup)
+- `openedx-content-libraries-lti-provider.md` — Studio as LTI provider: feature flags, URLs, PyLTI1p3 Django Admin, CORS, access gate
+
+**Pages updated**:
+- `lti-consumer-xblock.md` — added Tool Public Key field; added "Collecting consumer config" section with all values to copy to provider; added source
+- `lti-launch-flow.md` — added provider-side URL table (Studio/CMS); added source
+- `index.md` — added 3 new pages
+
+---
+
 ## 2026-05-21 — Ingest: openedx-ltistore README
 
 **Source**: `raw/openedx-ltistore-readme.md`

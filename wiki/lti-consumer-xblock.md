@@ -2,7 +2,7 @@
 
 **Summary**: The `lti_consumer` XBlock is how Open edX acts as an LTI Platform (consumer). It embeds external LTI tools in course content.
 
-**Sources**: `xblock-lti-consumer-readme.rst`
+**Sources**: `xblock-lti-consumer-readme.rst`, `SMS-LTI 1.3 Setup Guide - Open edX library unit as LTI provider.pdf`
 
 **Last updated**: 2026-05-21
 
@@ -63,7 +63,24 @@ Configure in Studio block edit:
 |-------------|----------------|
 | Tool Launch URL | Tool's launch endpoint (`target_link_uri`) |
 | Tool Initiate Login URL | Tool's OIDC login initiation URL |
-| Tool Public Key (or Keyset URL) | Used to verify tool's JWT signatures (for tool→platform service calls) |
+| Tool Public Key | PEM public key of the tool (alternative to Keyset URL) |
+| Tool Keyset URL | Tool provider's JWKS URL (alternative to Tool Public Key) |
+
+When provider is Open edX Studio, Tool Public Key = content of `lti-tool.pub` generated on the provider side.
+
+## Collecting consumer config for the provider
+
+After saving the XBlock, Studio preview displays values the provider (tool) needs:
+
+| Value | Example |
+|-------|---------|
+| Client ID | `86f4767d-aa63-4f48-8a7a-250c7eadef91` |
+| Deployment ID | `1` |
+| Keyset URL | `https://lms.example.com/api/lti_consumer/v1/public_keysets/<uuid>` |
+| Access Token URL | `https://lms.example.com/api/lti_consumer/v1/token/<uuid>` |
+| OIDC Callback URL | `https://lms.example.com/api/lti_consumer/v1/launch/` |
+
+Copy all of these to the provider's Django Admin configuration. See [[openedx-self-referential-setup]] for full workflow.
 
 ## LTI 1.3 Studio settings (XBlock fields)
 
