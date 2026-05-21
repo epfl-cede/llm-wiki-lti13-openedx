@@ -2,7 +2,7 @@
 
 **Summary**: The three-step OIDC-based flow by which a Platform launches a user into a Tool.
 
-**Sources**: `Learning Tools Interoperability Core Specification 1.3 - IMS Global Learning Consortium.md`
+**Sources**: `Learning Tools Interoperability Core Specification 1.3 - IMS Global Learning Consortium.md`, `xblock-lti-consumer-readme.rst`
 
 **Last updated**: 2026-05-21
 
