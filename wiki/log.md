@@ -4,6 +4,13 @@ Append-only record of all wiki operations.
 
 ---
 
+## 2026-05-21 — Two-instance setup guide: live testing complete
+
+**Pages updated**:
+- `two-instance-lti-setup.md` — status changed from DRAFT to Tested (Teak); fixes from live testing: Issuer field required in PyLTI1p3 tool config; CORS_ORIGIN_WHITELIST needs all three consumer domains (LMS, Studio, app/MFE); real hostnames replaced with example.com
+
+---
+
 ## 2026-05-21 — Ingest: SMS-LTI 1.3 Setup Guide PDF
 
 **Source**: `raw/SMS-LTI 1.3 Setup Guide - Open edX library unit as LTI provider.pdf`

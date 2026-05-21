@@ -4,7 +4,7 @@
 
 **Sources**: `SMS-LTI 1.3 Setup Guide - Open edX library unit as LTI provider.pdf`
 
-**Status**: DRAFT — being refined through live testing
+**Status**: Tested — verified working on Teak release
 
 **Last updated**: 2026-05-21
 
@@ -38,7 +38,7 @@ lms.consumer.example.com  (Consumer LMS)
 | **5** | — | **Configure LTI Consumer XBlock** in `studio.consumer.example.com`:<br><br>Course unit → Add → Advanced → LTI Consumer → Edit<br><br>Set these fields (leave rest as default):<br>**LTI Version:** LTI 1.3<br>**Tool Launch URL:** Launch URL from Provider<br>**Tool Initiate Login URL:** Login URL from Provider<br>**Tool Public Key:** paste `lti-tool.pub` content<br>**Deep Linking Launch URL:** same as Tool Launch URL<br><br>Save. |
 | **←** | — | **Share with Provider** (shown in block preview after save):<br>• Client ID<br>• Deployment ID (usually `1`)<br>• Keyset URL: `.../api/lti_consumer/v1/public_keysets/...`<br>• Access Token URL: `.../api/lti_consumer/v1/token/...`<br>• OIDC Callback URL: `.../api/lti_consumer/v1/launch/` |
 | **6** | **Add LTI Tool Key** at<br>`https://lms.provider.example.com/admin/lti1p3_tool_config/ltitoolkey/`<br><br>*(LMS and CMS admin share the same tables)*<br><br>**Name:** e.g. `university-key`<br>**Private Key:** content of `lti-tool.key`<br>**Public Key:** content of `lti-tool.pub`<br><br>Save. | — |
-| **7** | **Add LTI Tool Configuration** at<br>`/admin/lti1p3_tool_config/ltitool/`<br><br>**Title:** e.g. `University Consumer`<br>**Issuer:** `https://lms.consumer.example.com`<br>**Client id:** Client ID from Consumer<br>**Auth login url:** OIDC Callback URL from Consumer<br>**Auth token url:** Access Token URL from Consumer<br>**Key set url:** Keyset URL from Consumer<br>**Deployment ids:** `["1"]`<br>**Tool key:** key from Step 6<br><br>Save.<br><br>⚠️ **Issuer must be exact** — PyLTI1p3 looks up configs by `(iss, client_id)` pair. Wrong domain (e.g. missing `test-` prefix) causes: `iss ... not found in settings`. | — |
+| **7** | **Add LTI Tool Configuration** at<br>`/admin/lti1p3_tool_config/ltitool/`<br><br>**Title:** e.g. `University Consumer`<br>**Issuer:** `https://lms.consumer.example.com`<br>**Client id:** Client ID from Consumer<br>**Auth login url:** OIDC Callback URL from Consumer<br>**Auth token url:** Access Token URL from Consumer<br>**Key set url:** Keyset URL from Consumer<br>**Deployment ids:** `["1"]`<br>**Tool key:** key from Step 6<br><br>Save.<br><br>⚠️ **Issuer must be exact** — PyLTI1p3 looks up configs by `(iss, client_id)` pair. Wrong domain causes: `iss ... not found in settings`. | — |
 | **8** | **Link tool config to library** at<br>`/admin/content_libraries/contentlibrary/`<br><br>Find library → Edit → **Authorized lti tool configs** → select config from Step 7 → Save.<br><br>⚠️ Without this, all launches fail. | — |
 | **9** | — | **Test**: go to course unit → **View Live** or **Preview**<br><br>Library component should load in iframe ✓ |
 
